@@ -13,7 +13,7 @@ For example, only group settings and permissions are converted, no user will be 
 7 => MYBB_GUESTS, // Guests
 8 => MYBB_AWAITING, // Awaiting Activation
 ////////// Discuz! normal user groups starts here ///////////
-9 => MYBB_REGISTERED, // Registered, Discuz!: any user in this group usually has a negative credite, so some permissions are denied
+9 => MYBB_REGISTERED, // Registered, Discuz!: any user in this group usually has a negative credit (like post number), so some permissions are denied
 10 => MYBB_REGISTERED, // Registered
 11 => MYBB_REGISTERED, // Registered
 12 => MYBB_REGISTERED, // Registered
