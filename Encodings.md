@@ -6,7 +6,7 @@ Here's an incomplete table showing encoding/charest mapping between a MySQL char
 | UTF-8         | utf8mb4       |          UTF-8 |
 | --------------| **European**  | ---------------|
 | ISO-8859-1    | latin1        |     ISO-8859-1 |
-| ISO-8859-1    | latin2        |     ISO-8859-2 |
+| ISO-8859-2    | latin2        |     ISO-8859-2 |
 | --------------|   **Asian**   | ---------------|
 | CP936         | gb2312        | EUC-CN / CP936 / GB2312 |
 | GBK           | gbk           |       *(none)* |
